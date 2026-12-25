@@ -1,4 +1,4 @@
-# Garden RT for The Sims 4
+# Garden RT: ray tracing and DLSS for The Sims 4
 
 Ray traced reflections, shadows and light for the DirectX 11 version of The Sims 4, together with NVIDIA DLAA or DLSS.
 **Experimental · Windows · NVIDIA RTX · one game version.**
@@ -9,7 +9,12 @@ Ray traced reflections, shadows and light for the DirectX 11 version of The Sims
 **Ask your agent**
 
 ```text
-Install Garden RT v1.0.0-rc.1 for The Sims 4. Check my PC and the game version first, ask before replacing files of another mod, verify the result and show me how to remove it. Use https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0-rc.1/AGENTS.md
+Install Garden RT v1.0.0-rc.1 for The Sims 4 on this PC.
+Read https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0-rc.1/AGENTS.md and follow its install procedure.
+Check my graphics card and the game version first and tell me if they do not fit.
+Ask me which mode I want (DLAA, Quality or Balanced), before you close the game,
+and before you replace a file of another mod. If you cannot find the game or its folder in Documents, ask me where it is.
+At the end tell me what was installed, how I can check in the game that it works, and how to remove it.
 ```
 
 **[Install manually](#install)**: close the game, extract the [zip](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip) and run `INSTALL.cmd`.
