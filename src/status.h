@@ -2,6 +2,7 @@
 // Turns the state of every frame into the few lines a reader wants to see:
 // changes that last, the speed, and full counters now and then.
 #include "log.h"
+#include "ordinary_shaders.h"
 #include <array>
 #include <atomic>
 #include <cstring>
@@ -22,7 +23,7 @@ class Watch {
  };
  Track rays_,dlss_;
  std::atomic<unsigned> shaders_{},known_{};
- std::array<std::atomic<uint64_t>,24> strange_{}; // vertex and pixel shader
+ std::array<std::atomic<uint64_t>,96> strange_{}; // vertex and pixel shader
  LARGE_INTEGER rate_{},last_{},begin_{},window_{};
  unsigned long long frames_=0,rayFrames_=0,dlssFrames_=0;
  unsigned slow_=0;float worst_=0;
@@ -43,6 +44,7 @@ public:
  // A draw of the scene with a vertex shader the mod does not know, from any thread.
  void unknown(unsigned vs,unsigned ps){
   const uint64_t pair=uint64_t(vs)<<32|ps;
+  if(ordinary(pair))return;
   for(auto& s:strange_){
    uint64_t was=s.load(std::memory_order_relaxed);
    if(was==pair||(!was&&s.compare_exchange_strong(was,pair))||was==pair)return;

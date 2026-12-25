@@ -3,37 +3,42 @@
 Ray traced reflections, shadows and light for the DirectX 11 version of The Sims 4, together with NVIDIA DLAA or DLSS.
 **Experimental · Windows · NVIDIA RTX · one game version.**
 
-> **Prerelease.** The code was cleaned up for publication after the last test in the game. This build passed the offline
-> tests and loads through ReShade in a test program, but it has not run in the game yet.
-
 **Ask your agent**
 
 ```text
-Install Garden RT v1.0.0-rc.1 for The Sims 4 on this PC.
-Read https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0-rc.1/AGENTS.md and follow its install procedure.
+Install Garden RT v1.0.0 for The Sims 4 on this PC.
+Read https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0/AGENTS.md and follow its install procedure.
 Check my graphics card and the game version first and tell me if they do not fit.
 Ask me which mode I want (DLAA, Quality or Balanced), before you close the game,
 and before you replace a file of another mod. If you cannot find the game or its folder in Documents, ask me where it is.
 At the end tell me what was installed, how I can check in the game that it works, and how to remove it.
 ```
 
-**[Install manually](#install)**: close the game, extract the [zip](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip) and run `INSTALL.cmd`.
+**[Install manually](#install)**: close the game, extract the [zip](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0/Garden-RT-v1.0.0.zip) and run `INSTALL.cmd`.
 
 **[Agent guide](AGENTS.md)** · [Requirements](#requirements) · [Settings](#settings) · [Update or remove](#update-or-remove) · [Something is wrong](#something-is-wrong)
 
 ## Screenshots
 
 Same save, same camera, highest graphics settings, 2560x1440. More of it in motion:
-[43 second film](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-comparison.mp4).
+[43 second film](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0/Garden-RT-comparison.mp4).
 
 | The Sims 4 | Garden RT |
 |---|---|
-| ![A lit hearth: the fire lights the floor and the furniture casts shadows, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/hearth-vanilla.jpg) | ![A lit hearth: the fire lights the floor and the furniture casts shadows, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/hearth-garden-rt.jpg) |
-| ![Large hall: neon and furniture reflect in the dark floor, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/hall-vanilla.jpg) | ![Large hall: neon and furniture reflect in the dark floor, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/hall-garden-rt.jpg) |
-| ![Street at night in the rain, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/street-vanilla.jpg) | ![Street at night in the rain, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/street-garden-rt.jpg) |
-| ![Living room with a fireplace, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/cabin-vanilla.jpg) | ![Living room with a fireplace, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/cabin-garden-rt.jpg) |
-| ![Sports hall with a polished floor, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/gloss-vanilla.jpg) | ![Sports hall with a polished floor, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/gloss-garden-rt.jpg) |
-| ![Swimming pool by day, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/pool-vanilla.jpg) | ![Swimming pool by day, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0-rc.1/docs/img/pool-garden-rt.jpg) |
+| ![A lit hearth: the fire lights the floor and the furniture casts shadows, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/hearth-vanilla.jpg) | ![A lit hearth: the fire lights the floor and the furniture casts shadows, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/hearth-garden-rt.jpg) |
+| ![Large hall: neon and furniture reflect in the dark floor, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/hall-vanilla.jpg) | ![Large hall: neon and furniture reflect in the dark floor, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/hall-garden-rt.jpg) |
+| ![Street at night in the rain, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/street-vanilla.jpg) | ![Street at night in the rain, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/street-garden-rt.jpg) |
+| ![Living room with a fireplace, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/cabin-vanilla.jpg) | ![Living room with a fireplace, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/cabin-garden-rt.jpg) |
+| ![Sports hall with a polished floor, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/gloss-vanilla.jpg) | ![Sports hall with a polished floor, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/gloss-garden-rt.jpg) |
+| ![Swimming pool by day, without the mod](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/pool-vanilla.jpg) | ![Swimming pool by day, Garden RT](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/pool-garden-rt.jpg) |
+
+The parts that change the most, at 2x:
+
+| The Sims 4 | Garden RT |
+|---|---|
+| ![Wet pavement around a street light, neon reflects in it, without the mod, 2x](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/street-2x-vanilla.jpg) | ![Wet pavement around a street light, neon reflects in it, Garden RT, 2x](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/street-2x-garden-rt.jpg) |
+| ![Wall beside a fireplace, lit by the fire, without the mod, 2x](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/cabin-2x-vanilla.jpg) | ![Wall beside a fireplace, lit by the fire, Garden RT, 2x](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/cabin-2x-garden-rt.jpg) |
+| ![Dark floor of the hall with the reflection of a neon column, a lamp and plants, without the mod, 2x](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/hall-2x-vanilla.jpg) | ![Dark floor of the hall with the reflection of a neon column, a lamp and plants, Garden RT, 2x](https://raw.githubusercontent.com/TheWeaklessOne/sims4-garden-rt/v1.0.0/docs/img/hall-2x-garden-rt.jpg) |
 
 What to look for: floors, water and wet streets reflect the room and the people in it. Fireplaces, lamps, neon signs and
 coloured screens light what is around them. Objects cast shadows from the sun, from lamps and from daylight behind a
@@ -50,7 +55,7 @@ window, and corners have contact shadows.
 
 ## Install
 
-1. Download [`Garden-RT-v1.0.0-rc.1.zip`](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip) ([SHA-256](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip.sha256))
+1. Download [`Garden-RT-v1.0.0.zip`](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0/Garden-RT-v1.0.0.zip) ([SHA-256](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0/Garden-RT-v1.0.0.zip.sha256))
    and extract the whole zip into any folder outside the game. GitHub's own source archives work as well.
 2. Start the game once if you never have, then close it.
 3. Run `INSTALL.cmd` and choose a mode. It finds the Steam or EA app copy, downloads ReShade 6.9.1 from reshade.me and
@@ -89,7 +94,8 @@ to that number the real cost is higher than the table shows.
 | Swimming pool | 194 | 164 | 193 | 189 to 190 |
 
 Ranges come from two runs. On the street the slowest 1 % of frames ran at 67 fps with DLAA and at 138 fps without the
-mod. The table, the pictures and the film come from the last development build before the cleanup.
+mod. The table, the pictures and the film come from the last development build. Version 1.0.0 was measured again with
+DLAA and Quality: 164 and 196 in the hall, 137 and 189 on the street, 151 and 194 at the mirror, 178 and 195 at the pool.
 
 ## Settings
 

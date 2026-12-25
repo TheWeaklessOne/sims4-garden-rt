@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-rc.1",
+  "version": "1.0.0",
   "game": {
     "exe": "1.130.87.1020",
     "steam": "27402457"
@@ -17,7 +17,7 @@
   },
   "payload": {
     "payload\\GardenLamps.ts4script": "e64d5de83bbccf4183fa610e706a8696ac363dbc0a5d48b9d1a3bc3de3f5e9e5",
-    "payload\\garden-rt.addon64": "471812729e0a2dc483d29daced737541eca8ce5322d295859feb95def025fb71",
+    "payload\\garden-rt.addon64": "1cf1fac3a6d1bada89bcf5f2560f49d8e4d604cbc500a6e38c47a2d17a40f721",
     "payload\\garden-rt.ini": "3a119c0eea4cc535c4f24c451e2fb02f232dc6703586d0c966be60b6abfe8663",
     "payload\\ReShade.ini": "9e24b029b0e1e6e681adcc313367ca77cf06153f57367af214877b960d956c64",
     "payload\\ReShadePreset.ini": "f467e4dec1e2a30f3c5efb691677a05c04944e521396c823035ccca957e1e2f9"

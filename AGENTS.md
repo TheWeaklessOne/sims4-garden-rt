@@ -9,14 +9,13 @@ light and replaces the game's anti-aliasing with **NVIDIA DLAA or DLSS**.
 
 - `garden-rt.addon64`, a ReShade add-on in `Game\Bin`, does the rendering. `GardenLamps.ts4script` in `Mods` tells it
   where lamps, fires and windows are. Two generated `.sgr` files and two generated packages set the game's own options.
-- Status: v1.0.0-rc.1, prerelease. The build passed the offline tests, it has not run in the game after the last cleanup.
-  Development builds were tested on one PC: Windows 11, RTX 4080 SUPER, 2560x1440, Steam build 27402457.
+- Status: v1.0.0. Tested in the game on one PC: Windows 11, RTX 4080 SUPER, 2560x1440, Steam build 27402457.
 
 ## Facts an installer needs
 
 | Item | Value |
 |---|---|
-| Release | [Garden-RT-v1.0.0-rc.1.zip](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip), checksum in the same place with `.sha256` |
+| Release | [Garden-RT-v1.0.0.zip](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0/Garden-RT-v1.0.0.zip), checksum in the same place with `.sha256` |
 | Game version | `Game\Bin\TS4_x64.exe` 1.130.87.1020, Steam build 27402457. Others bring a warning. The install is refused, also with `-Force`, when a value to change in `GraphicsRules.sgr` is another one. Changed light tables are left out with a warning |
 | GPU | NVIDIA RTX. Anything else is refused unless `-Force` is given, and then the picture is worse than before |
 | Windows | 10 version 2004 (build 19041) or newer |
@@ -70,7 +69,8 @@ Start with `garden-rt.log`. `garden-rt.1.log` to `garden-rt.4.log` are the sessi
 | No `garden-rt.log` | ReShade did not load the add-on, or the game cannot write to its folder | Read `Game\Bin\ReShade.log`. In the second case it has a line about Garden RT, and the log is in `%LocalAppData%\GardenRT-logs`. Check with `status` that `dxgi.dll` is `ok`. An overlay or antivirus program may have replaced it |
 | `problem: the game does not run in DirectX 11` | `forcedx9 = 1` in `Options.ini` | Switch back to DirectX 11 |
 | `problem: another game version` | The game was updated | Remove the mod and wait for a new release |
-| `unknown in the scene=` with entries | Shaders (vertex/pixel) the mod does not know, usually another game version | Attach the report to an issue |
+| `unknown in the scene=` with entries | Shaders (vertex/pixel) nobody met in testing. A few on the supported game version are harmless, dozens mean another version | Compare the version in the log. If the picture is wrong, attach the report to an issue |
+| `asyncScene errors=` goes up | Frames without geometry while a lot loads | Normal, as long as it stands still in play |
 | `problem: the graphics device was removed` | Driver crash or timeout | Update the driver, remove overclocking, attach the report |
 | `problem: this is not an NVIDIA card` | The game runs on the integrated card | Windows Settings, Display, Graphics: set `TS4_x64.exe` to high performance |
 | `DLSS: scene-size-does-not-fit-mode` | `GraphicsRules.sgr` and `Mode` differ | Run `INSTALL.cmd` again |
