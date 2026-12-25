@@ -1,0 +1,14 @@
+{
+  "files": {
+    "profile\\ConfigOverride\\Ts4CommonRules.sgr": "a4a57ba0ac3484db13c73a8b51020d2a582cb9623280deb0d909c4bf0dfa3384",
+    "profile\\Mods\\Garden\\GardenLight.package": "824d45357d3490f23a61f750bae3faea02090c2076aada88ec28652dc6095fbc",
+    "profile\\Mods\\Garden\\GardenInterior.package": "e7c61265714c410e152a4dcdb0ddab28bef55b4e6e342a28c82946b28113234c",
+    "bin\\dxgi.dll": "df86e94e6ed75c8cc19866a33064ca6467e6122f8bcdb595f8d234241540852b",
+    "bin\\GardenRT\\nvngx_dlss.dll": "d00b5b0ab29c3ca101b70c3a5ecb3a01b7ef33766a3383a28a18623083e6123e"
+  },
+  "rules": {
+    "DLAA": "26515a230565b5e8f72aaf78a99fb784e46089999eb77d6e3c4393271bc2adaa",
+    "Quality": "74d67f7d8f7c261d8124c66f0b742452ac4e39931b3bf3ec0ecb688d63f060e3",
+    "Balanced": "98f723db524aef19f51952302fef507cd2e67381e015a3edf3f5ff4e445dbe35"
+  }
+}

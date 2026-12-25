@@ -1,0 +1,14 @@
+* text=auto
+*.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.addon64 binary
+*.ts4script binary
+*.jpg binary
+payload/*.ini -text
+*_bytecode.h linguist-generated
+src/dxr/materials.h linguist-generated
+src/layers/programs.h linguist-generated
+src/glass/bytecode.h linguist-generated
+src/hydro/bytecode.h linguist-generated
+src/gather/leaf_extra.h linguist-generated
+src/actors/*_table.h linguist-generated

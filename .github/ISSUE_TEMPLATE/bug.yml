@@ -1,0 +1,31 @@
+name: Problem in the game
+description: Crash, black screen, flicker, wrong light, no effect, low frame rate
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What do you see, where in the game, and does it happen every time? A screenshot helps.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Run REPORT.cmd after the problem and drop GardenRT-report-….zip from your desktop here. Look through it first. It holds logs, your hardware and the names of mods and libraries, no saves.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Mode
+      options: [DLAA, Quality, Balanced]
+    validations:
+      required: true
+  - type: dropdown
+    id: without
+    attributes:
+      label: Is it gone after UNINSTALL.cmd?
+      options: ["Yes", "No", Not tried]
+    validations:
+      required: true

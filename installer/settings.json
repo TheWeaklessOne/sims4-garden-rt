@@ -1,0 +1,40 @@
+{
+  "tables": [
+    { "group": "295874", "name": "Renderer.GlobalShadowSettings", "values": [
+      ["CSC_0_mPlanes2", 30, 34], ["CSC_0_mPlanes3", 90, 114], ["CSC_0_mBlendDist1", 10, 12], ["CSC_0_mFadeOutDist", 10, 16],
+      ["CSC_1_mPlanes2", 180, 192], ["CSC_1_mPlanes3", 300, 336], ["CSC_1_mBlendDist1", 30, 34], ["CSC_1_mFadeOutDist", 40, 48]] },
+    { "group": "33A053", "name": "Renderer.GlobalDofSettings", "values": [
+      ["FarBlurStrength_0", 1, 0.52], ["NearBlurStrength_1", 1, 0.52], ["FarBlurStrength_1", 0.2, 0.10]] },
+    { "group": "6EE320", "name": "Renderer.GlobalSsaoSettings", "values": [
+      ["Min_Intensity_0", 0.308, 0.20], ["Min_Intensity_1", 0.342, 0.24], ["Min_Intensity_2", 0.4, 0.32],
+      ["Max_Intensity_0", 0.378, 0.246], ["Max_Intensity_1", 0.388, 0.272], ["Max_Intensity_2", 0.4, 0.32]] },
+    { "group": "E2451B", "name": "Renderer.GlobalVolLightScatteringSettings", "values": [["mIntensity", 0.4, 0.46]] }
+  ],
+  "interior": {
+    "group": "B2600F", "light": "Renderer.BBBLight", "general": "Renderer.GlobalLightSettings",
+    "intensity": [0.3, 0.3, 0.3, 0.4, 0.4, 0.4],
+    "color": [[0.55, 0.55, 0.9], [0.55, 0.55, 0.9], [0.55, 0.55, 0.9], [0.55, 0.55, 1.0], [0.55, 0.55, 1.0], [0.632, 0.55, 0.468]],
+    "threshold": 1.0,
+    "ours": { "share": 0.60, "color": [0.62, 0.61, 0.72], "threshold": 0.75 }
+  },
+  "rules": [
+    ["LightingQuality", "$VeryHigh", "ShadowMapSize", "2048", "4096"],
+    ["GeneralReflections", "$High", "WaterReflectionAreaThresholdLot", "50", "25"],
+    ["GeneralReflections", "$High", "WaterReflectionAreaThresholdWorld", "75", "40"],
+    ["GeneralReflections", "$High", "InteriorMirrorFarPlane", "75.0f", "100.0f"],
+    ["GeneralReflections", "$High", "ExteriorMirrorFarPlane", "150.0f", "200.0f"],
+    ["ObjectQuality", "$High", "MipDiscardHintAggressive", "3", "2"],
+    ["ObjectQuality", "$High", "MipDiscardHintAboveNormal", "2", "1"],
+    ["ObjectQuality", "$High", "MipDiscardHintNormal", "1", "0"],
+    ["ObjectQuality", "$High", "TextureSizeThreshold", "1024", "4096"],
+    ["ObjectQuality", "$High", "ObjectLODBias", "\"0.6666\"", "\"0.25\""],
+    ["TerrainQuality", "$High", "TerrainLODBoost", "1", "2"],
+    ["EdgeSmoothing", "$Low", "FSAALevel", "2", "0"],
+    ["EdgeSmoothing", "$Medium", "FSAALevel", "4", "0"],
+    ["EdgeSmoothing", "$High", "FSAALevel", "8", "0"],
+    ["SceneResolution", "$Low", "PseudoResolutionRatio", "\"5,8\"", "RATIO"],
+    ["SceneResolution", "$Medium", "PseudoResolutionRatio", "\"25,32\"", "RATIO"],
+    ["SceneResolution", "$High", "PseudoResolutionRatio", "\"0,0\"", "RATIO"]
+  ],
+  "ratios": { "DLAA": "\"0,0\"", "Quality": "\"2,3\"", "Balanced": "\"29,50\"" }
+}

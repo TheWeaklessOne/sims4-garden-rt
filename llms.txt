@@ -1,0 +1,8 @@
+# Garden RT for The Sims 4
+
+> Ray traced reflections, shadows and light (DXR 1.1) with NVIDIA DLAA or DLSS for The Sims 4 in DirectX 11. ReShade add-on plus a script mod, one-click installer and removal. Windows, NVIDIA RTX, game version 1.130.87.1020. MIT.
+
+- [AGENTS.md](https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0-rc.1/AGENTS.md): install, verify, troubleshoot, remove, build and release
+- [README.md](https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0-rc.1/README.md): overview, pictures, manual install, limits
+- [manifest.json](https://github.com/TheWeaklessOne/sims4-garden-rt/blob/v1.0.0-rc.1/manifest.json): game version, pinned downloads and SHA-256
+- [v1.0.0-rc.1](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/tag/v1.0.0-rc.1): [Garden-RT-v1.0.0-rc.1.zip](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip) and [SHA-256](https://github.com/TheWeaklessOne/sims4-garden-rt/releases/download/v1.0.0-rc.1/Garden-RT-v1.0.0-rc.1.zip.sha256)

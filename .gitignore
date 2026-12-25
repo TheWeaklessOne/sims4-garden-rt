@@ -1,0 +1,5 @@
+/build/
+/dist/
+/downloads/
+/external/
+__pycache__/
